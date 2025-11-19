@@ -1,0 +1,157 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: lab(40.84% 10.66 4.08);
+  color: #222;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  transition: background-color 0.4s ease;
+}
+
+.navbar-brand {
+  color: #ffc0cb !important;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: hwb(0 100% 0%) !important;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffc0cb !important;
+}
+
+ #inicio{
+  background-color: lab(60.41% 39.54 4.67);
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 10px;
+}
+
+#inicio h2 {
+  font-weight: 700;
+  color: oklch(22.213% 0.00003 271.152);
+  margin-bottom: 20px;
+  animation: fadeInDown 1s ease;
+}
+
+#inicio p {
+  color: #1b1b1b;
+  max-width: 700px;
+  margin: auto;
+  font-size: 1.1rem;
+  animation: fadeIn 1.5s ease;
+}
+
+
+#proyectos {
+  background-color: #dfa4a4;
+}
+#proyectos h5{color: white}
+
+.proyecto-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: rgb(104, 89, 92)
+}
+
+.proyecto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.proyecto-card img {
+  border-radius: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+.btn-primary {
+  background-color: #ffc0cb;
+  border: none;
+  color: #111;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #f28da5;
+  transform: scale(1.05);
+}
+
+#habilidades {
+  background-color: oklab(46.344% 0.00871 0.00269);
+}
+
+#habilidades h2 {
+  color: #111;
+}
+
+.badge {
+  background-color: #111 !important;
+  color: #ffc0cb;
+  font-size: 1rem;
+  border-radius: 20px;
+  padding: 10px 14px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.badge:hover {
+  transform: scale(1.1);
+  background-color: #ffc0cb !important;
+  color: #111;
+}
+
+
+#contacto {
+  background:  #dfa4a4;
+}
+
+#contacto a {
+  color: hsl(0, 2%, 21%);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#contacto a:hover {
+  color: #111;
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #ffc0cb;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f28da5;
+}

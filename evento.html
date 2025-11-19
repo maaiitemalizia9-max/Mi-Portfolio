@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eventos Culturales</title>
+
+    <!-- Bootstrap CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+      html { scroll-behavior: smooth; }
+      body { padding-top: 70px; }
+      .card-img-top { height: 180px; object-fit: cover; }
+      .hero {
+        background: linear-gradient(90deg, hsla(0, 0%, 0%, 0.902), #1e1e1fd9),  center/cover no-repeat;
+        color: white;
+        padding: 80px 0;
+      }
+      .footer-social a { font-size: 1.3rem; margin-right: 0.8rem; }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navbar (fixed top) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">EventosCBA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#destacados">Destacados</a></li>
+            <li class="nav-item"><a class="nav-link" href="#todos">Todos los eventos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Reservas</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre nosotros</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero text-center">
+      <div class="container">
+        <h1 class="display-5 fw-bold">Eventos culturales y artísticos</h1>
+        <p class="lead">Conciertos, muestras, teatro y actividades para disfrutar en tu ciudad. Reserva tu entrada en un clic.</p>
+        <a href="#destacados" class="btn btn-outline-light btn-lg">Ver eventos</a>
+      </div>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        <!-- Section: Destacados (grid de cards) -->
+        <section id="destacados" class="mb-5">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h3">Eventos destacados</h2>
+            <a href="#todos" class="small">Ver todos</a>
+          </div>
+
+          <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="https://centrodeartemdp.com/wp-content/uploads/2025/09/1440x500-11-1024x356.jpg" class="card-img-top" alt="Concierto">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title"> La Gambeta</h5>
+                  <p class="card-text">Comedia — Teatro Roxy · 18 Oct 2025 · 21:00 hs</p>
+                  <p class="mt-auto"><strong>Precio:</strong> $30.000 a $35.000</p>
+                  <div class="mt-3 d-flex gap-2">
+                    <a href="#contacto" class="btn btn-primary btn-sm">Reservar</a>
+                    <a href="#" class="btn btn-outline-secondary btn-sm">Más info</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="https://centrodeartemdp.com/wp-content/uploads/2025/10/TAPARI_1440x500_PLATEA-1-1024x356.jpg" class="card-img-top" alt="Exposición">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Rodrigo Tapari</h5>
+                  <p class="card-text">Recital — Teatro Roxy · 21 Nov 2025 · 21:30 hs</p>
+                  <p class="mt-auto"><strong>Precio:$24.000 a $35.000</strong></p>
+                  <div class="mt-3 d-flex gap-2">
+                    <a href="#contacto" class="btn btn-primary btn-sm">Reservar</a>
+                    <a href="#" class="btn btn-outline-secondary btn-sm">Más info</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-md-4">
+              <div class="card h-100 shadow-sm">
+                <img src="https://centrodeartemdp.com/wp-content/uploads/2025/09/imagen-1-criado-por-lobos-1440x500-1-1024x356.png" class="card-img-top" alt="Teatro">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title">Pablo Agustín "criado por lobos"</h5>
+                  <p class="card-text"> Stand Up — Teatro Roxy · 1 Nov 2025 · 21:00 hs</p>
+                  <p class="mt-auto"><strong>Precio:</strong> $30.000 a $35.000</p>
+                  <div class="mt-3 d-flex gap-2">
+                    <a href="#contacto" class="btn btn-primary btn-sm">Reservar</a>
+                    <a href="#" class="btn btn-outline-secondary btn-sm">Más info</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- Section: Todos los eventos (grilla responsive) -->
+        <section id="todos" class="mb-5">
+          <h2 class="h4 mb-3">Todos los eventos</h2>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+            <div class="col">
+              <div class="card h-100">
+                <img src="https://www.mardelplata.gob.ar/sites/default/files/xFoto,P20MGP,P20-,P20Techweekweb.jpg.pagespeed.ic.bFfqf5Ff_y.webp" class="card-img-top" alt="Jazz Night">
+                <div class="card-body">
+                  <h5 class="card-title">Se viene la Mar del Plata Tech Week: Tecnología, conocimiento e innovación</h5>
+                  <p class="card-text small">en el Salon Jano’s,en la Universidad Tecnológica Nacional ,en el Centro Cultural Estación Terminal Sur el primer WorkSummit,en el Centro Cultural Estación Terminal Sur. · 9 a 17 Oct 2025 · 13:45 · Gratis</p>
+                  <a href="#contacto" class="btn btn-sm btn-outline-primary">Reservar</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <img src="c:\Users\estudiante\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\A3149B45CBD3BF9980F7DB0FCA8A3094\Imagen de WhatsApp 2025-10-13 a las 14.05.36_5a63601f.jpg" class="card-img-top" alt="Danza">
+                <div class="card-body">
+                  <h5 class="card-title">One Shot</h5>
+                  <h6> – Explosión de talento en el escenario.<br>
+                Más de 40 artistas en escena.</h6>
+                  <p class="card-text small">Una experiencia multisensorial, con gran variedad de artistas en escena, música en vivo y sorpresas increíbles!
+                    Teatro Roxy · 19 Oct 2025 · 19:30 · $10.000</p>
+                  <a href="#contacto" class="btn btn-sm btn-outline-primary">Reservar</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <img src="https://www.mardelplata.gob.ar/sites/default/files/xBiblioteca,P20Parlante,P2005-2,P20,281,29.jpg.pagespeed.ic.FhKqijh6jz.webp" class="card-img-top" alt="Performance">
+                <div class="card-body">
+                  <h5 class="card-title">Teatro, danza comunitaria y talleres creativos: la Biblioteca Parlante da a conocer su programación para octubre</h5>
+                  <p class="card-text small"> · 11 Oct 2025 · 16:30 · Gratis</p>
+                  <a href="#contacto" class="btn btn-sm btn-outline-primary">Reservar</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- más tarjetas... -->
+          </div>
+        </section>
+
+        <!-- Section: Contacto / Reservas -->
+        <section id="contacto" class="mb-5">
+          <h2 class="h4 mb-3">Reservá tu entrada</h2>
+
+          <div class="row">
+            <div class="col-lg-6">
+              <form id="reservaForm" class="needs-validation" novalidate>
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" required>
+                  <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" required>
+                  <div class="invalid-feedback">Ingresá un email válido.</div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="evento" class="form-label">Evento</label>
+                  <select id="evento" class="form-select" required>
+                    <option value="">Elegí</option>
+                    <option>Concierto: Rodrgo Tapari — 21 Nov 2025</option>
+                    <option>Muestra: One Shot — 19 Oct 2025</option>
+                    <option>Teatro: La Gambeta — 18 Oct 2025</option>
+                    <option>Teatro: Criado por Lobos - 01 Nov 2025 </option>
+                    <option>Biblioteca Parlante: Talleres creativos,Teatro y danz - 11 Oct 2025</option>
+                    <option>Tecnologia:Tech Week - 9 Oct 2025</option>
+                  </select>
+                  <div class="invalid-feedback">Seleccioná un evento.</div>
+                </div>
+
+                <div class="mb-3 row">
+                  <div class="col-6">
+                    <label for="entradas" class="form-label">Entradas</label>
+                    <input type="number" id="entradas" class="form-control" min="1" value="1" required>
+                    <div class="invalid-feedback">Indica cuántas entradas necesitas.</div>
+                  </div>
+
+                  <div class="col-6">
+                    <label for="fecha" class="form-label">Fecha</label>
+                    <input type="date" id="fecha" class="form-control" required>
+                    <div class="invalid-feedback">Seleccioná una fecha.</div>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje (opcional)</label>
+                  <textarea id="mensaje" class="form-control" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-success">Enviar reserva</button>
+              </form>
+
+              <div id="formResult" class="mt-3" style="display:none;"></div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="p-4 bg-light rounded">
+                <h5>Información</h5>
+                <p class="small mb-1">Teléfono: +54 351 123-4567</p>
+                <p class="small mb-1">Email: info@eventoscba.com</p>
+                <p class="small">Dirección: Av. Cultura 1200, Ciudad</p>
+
+                <hr>
+                <h6>Horarios de atención</h6>
+                <p class="small mb-0">Lunes a Viernes: 9:00 - 18:00</p>
+                <p class="small">Sábados: 10:00 - 14:00</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sobre nosotros -->
+        <section id="sobre" class="mb-5">
+          <h2 class="h4 mb-3">Sobre nosotros</h2>
+          <p class="small">Somos una comunidad dedicada a difundir la escena cultural local. Organizamos y difundimos conciertos, muestras y actividades para todo público.</p>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container d-md-flex justify-content-between align-items-center">
+        <div class="mb-3 mb-md-0">
+          <strong>EventosCBA</strong>
+          <div class="small">© 2025 • Todos los derechos reservados</div>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" class="text-white" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS (Popper + Bootstrap) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // Simple form validation + fake submission
+      (function () {
+        'use strict'
+        const form = document.getElementById('reservaForm');
+        const result = document.getElementById('formResult');
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+
+          if (!form.checkValidity()) {
+            form.classList.add('was-validated');
+            return;
+          }
+
+          // Collect data (in a real app you'd POST to a server)
+          const data = {
+            nombre: document.getElementById('nombre').value,
+            email: document.getElementById('email').value,
+            evento: document.getElementById('evento').value,
+            entradas: document.getElementById('entradas').value,
+            fecha: document.getElementById('fecha').value,
+            mensaje: document.getElementById('mensaje').value
+          };
+
+          // Show confirmation
+          result.style.display = 'block';
+          result.className = 'alert alert-success';
+          result.innerHTML = `<strong>Reserva recibida</strong><br>Gracias ${data.nombre}. Te mandamos un email a ${data.email} con los detalles.`;
+
+          // Reset form visually
+          form.reset();
+          form.classList.remove('was-validated');
+        }, false)
+      })();
+    </script>
+  </body>
+</html>

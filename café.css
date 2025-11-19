@@ -1,0 +1,45 @@
+ body {
+      font-family: "Poppins", sans-serif;
+      background-color: lab(62.9% 7.65 28.42);
+    }
+
+    .navbar {
+      background-color: #4b2c20;
+    }
+
+    .navbar a {
+      color: white !important;
+    }
+
+    .carousel img {
+      height: 500px;
+      object-fit: cover;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    footer {
+      background-color: #4b2c20;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .menu-item {
+      background-color: #fff8f0;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+    }
+    
+    .dark-mode {
+      background-color: #121212;
+      color: white;
+    }

@@ -1,0 +1,96 @@
+ body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #1a1a1a;
+      color: #eee;
+      background-image: url(https://offloadmedia.feverup.com/barcelonasecreta.com/wp-content/uploads/2024/08/16114835/gimnasio-mas-grande-barcelona-fibra-max-1024x683.jpg);
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: 100% 100%;
+      height: auto;
+      table{
+      background-color: hwb(0 32% 67%);
+      
+      }
+    }
+    header {
+      background: #111;
+      color: #ff0000;
+      text-align: center;
+      padding: 30px;
+      background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi4nCiDglnWRHQw-Eyxj2iUjfB2WrtI_MdAg&s); 
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: 100% 100%;
+    }
+    header p {
+      color: #fff;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ff0000;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    section h2 {
+      color: #ff0000;
+      margin-bottom: 20px;
+    }
+    .planes, .entrenadores, .galeria {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #2a2a2a;
+      border-radius: 12px;
+      padding: 20px;
+      width: 230px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card h3 {
+      color: #ff0000;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .galeria img {
+      border-radius: 10px;
+      width: 260px;
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+     table {
+    margin: auto;
+    }

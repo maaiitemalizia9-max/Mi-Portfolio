@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revista Digital</title>
+  <link rel="stylesheet" href="revista.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Tecno</h1>
+    <p>Innovación,tecnologia y cultura digital</p>
+  </header>
+
+  <div class="container mt-4">
+    <div class="row">
+
+      <div class="col-md-8">
+        <div class="card mb-4">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="IA 2025">
+          <div class="card-body">
+            <h5 class="card-title">La revolución de la Inteligencia Artificial en 2025</h5>
+            <p class="card-text">La IA está redefiniendo la forma en que trabajamos, aprendemos y vivimos. Conocé los avances más sorprendentes...</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">Leer más</button>
+          </div>
+        </div>
+
+        <div class="card mb-4">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Realidad virtual">
+          <div class="card-body">
+            <h5 class="card-title">Realidad virtual: el futuro del entretenimiento</h5>
+            <p class="card-text">Los videojuegos, conciertos y eventos ya están cambiando gracias a la inmersión total que ofrece la VR...</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">Leer más</button>
+          </div>
+        </div>
+
+        <div class="card mb-4">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=60" class="card-img-top" alt="Robótica">
+          <div class="card-body">
+            <h5 class="card-title">Robots domésticos: aliados en la vida diaria</h5>
+            <p class="card-text">Desde limpiar tu casa hasta cocinar, los robots inteligentes están transformando las tareas del hogar...</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">Leer más</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="sidebar">
+          <h4>Secciones</h4>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-dark">Inteligencia Artificial</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Gadgets</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Realidad Virtual</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Startups</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Ciencia y Datos</a></li>
+          </ul>
+          <hr>
+          <h5>Destacados</h5>
+          <p><a href="#" class="text-decoration-none text-secondary">El chip cerebral de Neuralink ya en pruebas</a></p>
+          <p><a href="#" class="text-decoration-none text-secondary">Apple lanza su nuevo visor de realidad mixta</a></p>
+          <p><a href="#" class="text-decoration-none text-secondary">El futuro de los autos autónomos</a></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">La revolución de la Inteligencia Artificial en 2025</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>La IA se ha convertido en una herramienta clave en casi todos los sectores. Desde la medicina hasta la educación, los algoritmos de aprendizaje profundo están optimizando procesos y mejorando la toma de decisiones. Las empresas están adoptando sistemas de automatización inteligente que ahorran tiempo y recursos, y los desarrollos en IA generativa abren nuevas posibilidades creativas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Realidad virtual: el futuro del entretenimiento</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>La VR está revolucionando la industria del entretenimiento. Con experiencias inmersivas cada vez más realistas, los usuarios pueden explorar mundos digitales, asistir a conciertos virtuales o visitar museos sin salir de casa. Además, la combinación de VR y AR promete experiencias híbridas aún más impactantes en los próximos años.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Robots domésticos: aliados en la vida diaria</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p>Los robots del hogar ya no son cosa del futuro. Modelos de limpieza, cocina o compañía están llegando a más hogares gracias a la reducción de costos y la mejora en inteligencia artificial. Estos dispositivos aprenden los hábitos de los usuarios y se integran con otros sistemas inteligentes para automatizar las tareas cotidianas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p> - Revista Digital | Todos los derechos reservados</p>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
